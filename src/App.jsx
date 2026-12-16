@@ -1,6 +1,8 @@
 
 import { useEffect, useState } from 'react'
 import { initiatePayment } from './services/paymentServices'
+import Crossword from './components/Crossword'
+import Leaderboard from './components/Leaderboard'
 import './App.css'
 
 const products = [
@@ -85,6 +87,7 @@ function App() {
           <a href="#home">Home</a>
           <a href="#about">About</a>
           <a href="#resources">Resources</a>
+          <a href="#crossword">Crossword</a>
           <a href="#youtube">YouTube</a>
         </nav>
 
@@ -299,6 +302,14 @@ function App() {
             </p>
           )}
         </section>
+
+        {/* CROSSWORD SECTION */}
+        <section id="crossword">
+          <Crossword />
+          </section>
+
+          {/* LEADERBOARD SECTION */}
+          <Leaderboard />
 
         {/* YOUTUBE SECTION */}
         <section className="youtube-section" id="youtube">

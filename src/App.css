@@ -62,7 +62,7 @@
 .hero-section {
   max-width: 1240px;
   margin: auto;
-  padding: 105px 36px 115px;
+  padding: 75px 36px 65px;
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
   align-items: center;
@@ -160,7 +160,7 @@
 
 .hero-visual {
   position: relative;
-  padding: 25px;
+  padding: 25px 25px 45px;
 }
 
 .visual-glow {
@@ -254,7 +254,7 @@
 .floating-label {
   position: absolute;
   bottom: 0;
-  left: 0;
+  left: 10px;
   padding: 13px 18px;
   background: #14243e;
   color: white;
@@ -600,7 +600,7 @@ footer > span {
   width: 100%;
   max-width: 1240px;
   margin: 0 auto;
-  padding: 100px 36px;
+  padding: 65px 36px 85px;
   overflow: hidden;
 }
 
@@ -930,3 +930,7 @@ footer > span {
   }
 }
 
+/* Fix leaderboard heading visibility in dark mode */
+.app[data-theme="dark"] .leaderboard-section .leaderboard-header h2 {
+  color: #ffffff !important;
+}

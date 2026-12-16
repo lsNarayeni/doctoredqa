@@ -1,0 +1,51 @@
+
+/* =========================================
+   LEADERBOARD — DARK THEME
+========================================= */
+
+[data-theme="dark"] .leaderboard-section {
+    color: #f1f5fb !important;
+  }
+  
+  .app[data-theme="dark"] .leaderboard-section .leaderboard-header h2 {
+    color: #ffffff !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+  
+  [data-theme="dark"] .leaderboard-header p {
+    color: #aab7ca !important;
+  }
+  
+  [data-theme="dark"] .leaderboard-panel {
+    background-color: #1b293d !important;
+    border-color: #34445b !important;
+  }
+  
+  [data-theme="dark"] .leaderboard-message {
+    color: #c4cfde !important;
+  }
+  
+  [data-theme="dark"] .leaderboard-table {
+    background-color: #1b293d !important;
+  }
+  
+  [data-theme="dark"] .leaderboard-table th {
+    background-color: #25344a !important;
+    color: #aab7ca !important;
+  }
+  
+  [data-theme="dark"] .leaderboard-table td {
+    background-color: #1b293d !important;
+    color: #e7edf7 !important;
+    border-color: #34445b !important;
+  }
+  
+  [data-theme="dark"] .leaderboard-table tbody tr:hover td {
+    background-color: #25344a !important;
+  }
+  
+  [data-theme="dark"] .leaderboard-error {
+    color: #f87171 !important;
+  }
+  
