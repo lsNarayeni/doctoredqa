@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react'
 import { initiatePayment } from './services/paymentServices'
 import Crossword from './components/Crossword'
-import Leaderboard from './components/Leaderboard'
+import Leaderboard from './components/LeaderBoard'
 import './App.css'
 
 const products = [

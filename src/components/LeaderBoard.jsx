@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { fetchLeaderboard } from "../services/leaderboard";
 
-import "./Leaderboard.css";
+import "./LeaderBoard.css";
 
 function formatTime(seconds) {
   const minutes = Math.floor(seconds / 60);
